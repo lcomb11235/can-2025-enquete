@@ -35,7 +35,8 @@ Chaque lecture dans `site/data.json` suit ce format :
   "detail": "Texte affiché quand la carte est dépliée.",
   "source": "g360",
   "doc": "tas_sentence",
-  "page": null
+  "page": 46,
+  "para": "164-165"
 }
 ```
 
@@ -43,6 +44,7 @@ Chaque lecture dans `site/data.json` suit ce format :
 - `source` : clé d'un article de presse dans `sources`.
 - `doc` : clé d'un document officiel dans `documents`.
 - `page` : numéro de page dans le document officiel. Renseigné, le lien ouvre le PDF à cette page.
+- `para` : numéro du paragraphe (§) dans le document, affiché à côté de la page.
 
 ## Voir la page en local
 
@@ -59,7 +61,10 @@ Puis ouvrir http://localhost:8000.
 
 Les rapports de l'arbitre, du commissaire et du coordinateur ne sont pas publics. Ils sont connus par les citations qu'en font la décision d'appel de la CAF et la sentence du TAS (TAS 2026/A/12295), relayées par la presse. La liste complète des sources est en bas de la page.
 
-## À faire
+## Référence principale
 
-- Déposer la sentence du TAS dans `sources/`.
-- Renseigner `page` pour chaque lecture à partir de cette sentence.
+La sentence du TAS (`sources/12295 sentence finale.pdf`, 53 pages) cite mot pour mot :
+
+- les rapports de l'arbitre (§ 8, p. 3), du commissaire (§ 9, p. 4) et du coordinateur général (§ 10, p. 4) ;
+- les motifs du Jury disciplinaire (§ 16, p. 5-7) et du Jury d'appel (§ 22, p. 8-10) ;
+- son propre raisonnement (§ 138-184, p. 41-50) et son dispositif (p. 53).

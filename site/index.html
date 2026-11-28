@@ -69,7 +69,8 @@
   .card.SEN .arrow{color:#6fd39a} .card.MAR .arrow{color:#ff8a8a} .card.NEUTRE .arrow{color:var(--mut)}
   .card .more{display:none;margin-top:8px;border-top:1px solid var(--line);padding-top:8px;font-size:13px;line-height:1.45;color:#cfcfd4}
   .card .refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-  .card .refs a{font-size:11.5px;text-decoration:none;border-radius:999px;padding:4px 9px;white-space:nowrap}
+  .card .refs a{font-size:11.5px;text-decoration:none;border-radius:12px;padding:4px 9px;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+  .card{min-width:0} .col{min-width:0}
   .card .refs a.doc{background:#fff;color:#000;font-weight:600}
   .card .refs a.press{border:1px solid var(--line);color:#9cc3ff}
   .card .more .qui{color:var(--mut);font-size:11.5px;display:block;margin-bottom:4px}
@@ -133,7 +134,7 @@ function card(D, l, extraHtml=""){
     <div class="arrow">${ARROW[l.camp]}</div>
     ${(l.detail || doc) ? `<div class="more"><span class="qui">${esc(a.qui)}</span>${esc(l.detail || "")}
       <div class="refs">
-        ${doc ? `<a class="doc" href="${esc(doc.url)}${l.page ? "#page=" + l.page : ""}" target="_blank" rel="noopener">📄 ${esc(doc.court)}${l.page ? " · p. " + l.page : ""} ↗</a>` : ""}
+        ${doc ? `<a class="doc" href="${esc(doc.url)}${l.page ? "#page=" + l.page : ""}" target="_blank" rel="noopener">📄 ${esc(doc.court)}${l.page ? " · p. " + l.page : ""}${l.para ? (/^\d/.test(l.para) ? " · § " : " · ") + l.para : ""} ↗</a>` : ""}
         ${src ? `<a class="press" href="${esc(src.url)}" target="_blank" rel="noopener">Presse : ${esc(src.titre.split(" – ")[0])} ↗</a>` : ""}
       </div></div>` : ""}
   </div>`;
@@ -191,8 +192,8 @@ function render(D){
   }
   $("#tl").innerHTML = h;
 
-  const used = [...new Set([...D.evenements.flatMap(e => e.lectures.map(l => l.source))])];
-  $("#foot").innerHTML = `<b>Méthode.</b> Les rapports de l'arbitre, du commissaire et du coordinateur sont connus par les citations qu'en font la décision d'appel de la CAF et la sentence du TAS, relayées par la presse. Minutes selon la sentence du TAS ; les rapports donnent des durées d'interruption différentes (10 à 14 min).<br><br>
+  const used = [...new Set([...D.evenements.flatMap(e => e.lectures.map(l => l.source)), ...(D.positions||[]).map(p => p.source)])].filter(k => k && D.sources[k]);
+  $("#foot").innerHTML = `<b>Méthode.</b> Les rapports de l'arbitre, du commissaire et du coordinateur ne sont pas publics : ils sont cités mot pour mot dans la sentence du TAS (§ 8 à 10), tout comme les motifs du Jury disciplinaire (§ 16) et du Jury d'appel (§ 22). Chaque carte renvoie à la page et au paragraphe de la sentence. Minutes selon la sentence ; les rapports donnent des durées d'interruption différentes (10 à 14 min).<br><br>
     <b>Sources</b><br>${used.map(k => `· <a href="${esc(D.sources[k].url)}" target="_blank" rel="noopener">${esc(D.sources[k].titre)}</a>`).join("<br>")}
     <br><br>Mise à jour : ${esc(D.miseAJour)}`;
 

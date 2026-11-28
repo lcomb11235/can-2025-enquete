@@ -1,11 +1,11 @@
 {
   "titre": "Sénégal – Maroc",
   "sousTitre": "Finale de la CAN 2025 · Rabat, 18 janvier 2026",
-  "miseAJour": "27 novembre 2026",
+  "miseAJour": "28 novembre 2026",
   "acteurs": {
     "arbitre": {
       "nom": "Arbitre",
-      "qui": "Jean-Jacques Ndala Ngambo",
+      "qui": "Jean-Jacques Ngambo Ndala",
       "forme": "●",
       "couleur": "#e8e8e8",
       "nat": "RD Congo 🇨🇩",
@@ -53,7 +53,7 @@
       "qui": "Gérald Simon (président), Ulrich Haas, Luigi Fumagalli",
       "forme": "★",
       "couleur": "#f0d264",
-      "nat": "France 🇫🇷 · Allemagne 🇩🇪 · Italie 🇮🇹",
+      "nat": "Professeurs à Dijon 🇫🇷, Hambourg/Zurich, Milan 🇮🇹",
       "role": "Tribunal arbitral du sport, à Lausanne. Indépendant des fédérations, c'est le dernier recours en matière sportive. Sa sentence ne peut être attaquée que devant le Tribunal fédéral suisse, et seulement pour des vices de procédure.",
       "note": "Décision rendue à l'unanimité des trois arbitres."
     }
@@ -96,210 +96,227 @@
     {
       "minute": "90+2",
       "titre": "But refusé au Sénégal",
-      "fait": "Ismaïla Sarr pousse le ballon au fond, mais l'arbitre avait sifflé une faute juste avant. Pas de VAR.",
+      "fait": "Sur un corner, le Sénégal pousse le ballon au fond des filets, mais l'arbitre avait sifflé une faute d'un joueur sénégalais juste avant.",
       "lectures": [
         {
           "acteur": "arbitre",
           "camp": "MAR",
           "court": "Faute avant le but",
-          "detail": "Le coup de sifflet est antérieur au but : le but ne compte pas.",
-          "source": "sna",
-          "doc": null,
-          "page": null
+          "detail": "Il siffle une faute sénégalaise juste avant que le ballon entre : le but ne compte pas.",
+          "doc": "tas_sentence",
+          "page": 2,
+          "para": "6",
+          "source": "sna"
+        }
+      ]
+    },
+    {
+      "minute": "90+6",
+      "titre": "Arrêt pour la VAR, tensions",
+      "fait": "Brahim Díaz se plaint d'avoir été ceinturé par Malick Diouf. L'arbitre arrête le jeu pour consulter la VAR. En tribune sud, des supporters sénégalais tentent d'envahir le terrain.",
+      "lectures": [
+        {
+          "acteur": "commissaire",
+          "camp": "NEUTRE",
+          "court": "Les deux bancs s'en mêlent",
+          "detail": "« Les officiels et remplaçants des deux équipes tentent de se battre » pendant la revue VAR.",
+          "doc": "tas_sentence",
+          "page": 4,
+          "para": "9",
+          "source": "yab"
+        },
+        {
+          "acteur": "coordinateur",
+          "camp": "NEUTRE",
+          "court": "Violences en tribune",
+          "detail": "Les supporters sénégalais de la tribune sud tentent d'envahir le terrain et blessent plusieurs agents de sécurité, pendant environ 15 minutes. Il signale aussi le comportement des ramasseurs de balles envers le gardien sénégalais en prolongation.",
+          "doc": "tas_sentence",
+          "page": 4,
+          "para": "10",
+          "source": "yab"
+        },
+        {
+          "acteur": "disciplinaire",
+          "camp": "NEUTRE",
+          "court": "Amendes aux deux",
+          "detail": "Procédure disciplinaire distincte : les deux fédérations sont sanctionnées pour le comportement de leurs supporters et de leurs officiels.",
+          "doc": "caf_disc",
+          "page": null,
+          "para": null,
+          "source": "aa"
         }
       ]
     },
     {
       "minute": "90+7",
       "titre": "Penalty accordé au Maroc",
-      "fait": "Sur un corner, Malick Diouf retient Brahim Díaz dans la surface. L'arbitre consulte la VAR et accorde le penalty.",
+      "fait": "Après consultation de la VAR, l'arbitre accorde un penalty pour une faute de Malick Diouf sur Brahim Díaz. Protestations sénégalaises : le penalty ne peut pas être tiré.",
       "lectures": [
         {
           "acteur": "arbitre",
           "camp": "MAR",
           "court": "Faute de Diouf",
-          "detail": "Penalty accordé après revisionnage VAR. Il signale que joueurs et staffs des deux camps se sont massés autour de l'écran, l'empêchant de travailler.",
-          "source": "yab",
+          "detail": "Penalty accordé après visionnage. Dans son rapport, il note que « les joueurs et staff des deux équipes ont envahi la zone de visionnage, m'empêchant de bien faire mon travail ».",
           "doc": "tas_sentence",
-          "page": null
+          "page": 3,
+          "para": "8",
+          "source": "yab"
         },
         {
           "acteur": "commissaire",
           "camp": "NEUTRE",
-          "court": "Tensions des deux côtés",
-          "detail": "À 90+6, des officiels et remplaçants des deux équipes ont tenté d'en venir aux mains. Aucun avis sur le penalty lui-même.",
-          "source": "yab",
+          "court": "Constat, sans avis",
+          "detail": "Il note la décision et les protestations sénégalaises qui suivent, sans se prononcer sur le bien-fondé du penalty.",
           "doc": "tas_sentence",
-          "page": null
+          "page": 4,
+          "para": "9"
         },
         {
           "acteur": "disciplinaire",
           "camp": "NEUTRE",
           "court": "Sanctionne les deux camps",
           "detail": "Ismaïla Sarr et Iliman Ndiaye suspendus pour comportement antisportif envers l'arbitre ; la fédération marocaine sanctionnée pour l'intrusion dans la zone VAR.",
-          "source": "aa",
           "doc": "caf_disc",
-          "page": null
+          "page": null,
+          "para": null,
+          "source": "aa"
         }
       ]
     },
     {
-      "minute": "90+8",
+      "minute": "90+16",
       "titre": "Départ des joueurs sénégalais",
-      "fait": "Sur consigne de Pape Thiaw, la plupart des joueurs sénégalais rentrent aux vestiaires. Sadio Mané reste sur la pelouse.",
+      "fait": "Plusieurs joueurs sortent peu à peu en protestation. À la 90+16, sur instruction de Pape Thiaw, la plupart rejoignent les vestiaires. Un joueur reste sur le terrain.",
       "lectures": [
         {
           "acteur": "arbitre",
           "camp": "NEUTRE",
-          "court": "Interruption temporaire",
-          "detail": "Son rapport parle d'une « interruption temporaire » : les joueurs sont aux vestiaires sur ordre du coach, le jeu reste suspendu.",
-          "source": "g360",
+          "court": "Arrêt de jeu temporaire",
+          "detail": "Son rapport parle d'« un arrêt de jeu temporaire » : les joueurs sont rentrés au vestiaire sur instruction de leur entraîneur.",
           "doc": "tas_sentence",
-          "page": null
+          "page": 3,
+          "para": "8",
+          "source": "g360"
         },
         {
           "acteur": "commissaire",
           "camp": "MAR",
-          "court": "Sortie ordonnée par le coach",
-          "detail": "Confirme que l'entraîneur a demandé aux joueurs de quitter le terrain et que la plupart sont partis. Son rapport sera retenu par le Jury d'appel.",
-          "source": "pulse",
+          "court": "Ordre du coach",
+          "detail": "« Le coach du Sénégal demande à ses joueurs de quitter le terrain, la plupart partent » : il constate une sortie ordonnée, et un match arrêté environ 14 minutes.",
           "doc": "tas_sentence",
-          "page": null
+          "page": 4,
+          "para": "9",
+          "source": "pulse"
         },
         {
           "acteur": "coordinateur",
           "camp": "MAR",
-          "court": "Absents ~10 minutes",
-          "detail": "Joueurs et staff absents environ dix minutes. Il note aussi qu'un joueur est resté et a demandé qu'on ramène ses coéquipiers. Le Jury d'appel s'appuie sur ce rapport pour parler d'« abandon de terrain ».",
-          "source": "sene",
+          "court": "« Abandonnant le match »",
+          "detail": "Il écrit que le staff a demandé aux joueurs d'aller aux vestiaires « abandonnant le match ». Il note aussi qu'un joueur est resté et a fait revenir ses coéquipiers, environ dix minutes plus tard.",
           "doc": "tas_sentence",
-          "page": null
+          "page": 4,
+          "para": "10",
+          "source": "sene"
         },
         {
           "acteur": "disciplinaire",
           "camp": "SEN",
           "court": "Pas un abandon",
-          "detail": "Les articles 82 et 84 visent un abandon définitif, pas une sortie temporaire suivie d'une reprise. La réclamation marocaine est rejetée (mais Pape Thiaw est suspendu 5 matchs).",
-          "source": "fafr",
-          "doc": "caf_disc",
-          "page": null
+          "detail": "Les articles 82 et 84 visent un arrêt définitif ou total du match. Ici, le match a repris et est allé à son terme : ils ne s'appliquent pas.",
+          "doc": "tas_sentence",
+          "page": 5,
+          "para": "16",
+          "source": "fafr"
         },
         {
           "acteur": "appel",
           "camp": "MAR",
           "court": "Infraction dès la sortie",
-          "detail": "Quitter le terrain sans autorisation suffit : l'infraction est consommée au moment de la sortie, définitive ou non. Décision prise à 4 voix sur 5.",
-          "source": "pulse",
-          "doc": "caf_appel",
-          "page": null
+          "detail": "« L'infraction est complète quand l'équipe quitte le terrain sans autorisation. » Le retour ne peut pas l'effacer rétroactivement. Décision à la majorité, un membre sur cinq en désaccord.",
+          "doc": "tas_sentence",
+          "page": 9,
+          "para": "22",
+          "source": "pulse"
         },
         {
           "acteur": "tas",
           "camp": "SEN",
           "court": "Retrait temporaire",
-          "detail": "L'article 82 vise des retraits définitifs. Le comportement est contraire aux valeurs du football, mais il relève des sanctions disciplinaires, pas du résultat.",
-          "source": "g360",
+          "detail": "L'article 82 vise des situations définitives, comme les trois autres cas qu'il prévoit (se retirer, ne pas se présenter, refuser de jouer). Une sortie momentanée n'en fait pas partie.",
           "doc": "tas_sentence",
-          "page": null
-        }
-      ]
-    },
-    {
-      "minute": "90+15",
-      "titre": "Incidents en tribunes",
-      "fait": "Des supporters tentent d'envahir la pelouse ; un laser vise le gardien sénégalais.",
-      "lectures": [
-        {
-          "acteur": "commissaire",
-          "camp": "NEUTRE",
-          "court": "Fautes des deux publics",
-          "detail": "Supporters sénégalais : agressions d'agents de sécurité, projectiles, tentative d'envahissement. Supporters marocains : laser sur le gardien sénégalais, « quelques secondes seulement ».",
-          "source": "yab",
-          "doc": "tas_sentence",
-          "page": null
-        },
-        {
-          "acteur": "coordinateur",
-          "camp": "NEUTRE",
-          "court": "Violences prolongées",
-          "detail": "Des supporters escaladent les panneaux publicitaires et blessent plusieurs agents ; les violences durent jusqu'à l'intervention des forces anti-émeute.",
-          "source": "yab",
-          "doc": "tas_sentence",
-          "page": null
-        },
-        {
-          "acteur": "disciplinaire",
-          "camp": "NEUTRE",
-          "court": "Amendes aux deux",
-          "detail": "Amendes pour les deux fédérations : plus de 600 000 $ côté sénégalais, 315 000 $ côté marocain.",
-          "source": "aa",
-          "doc": "caf_disc",
-          "page": null
+          "page": 46,
+          "para": "164-165",
+          "source": "g360"
         }
       ]
     },
     {
       "minute": "90+19",
       "titre": "Reprise du jeu",
-      "fait": "Mané ramène ses coéquipiers. L'arbitre siffle la reprise après 10 à 14 minutes d'interruption selon les rapports.",
+      "fait": "Toute l'équipe du Sénégal revient sur le terrain. L'arbitre siffle la reprise. Le Maroc veut reprendre pour tirer son penalty.",
       "lectures": [
         {
           "acteur": "arbitre",
           "camp": "NEUTRE",
-          "court": "Conditions réunies",
-          "detail": "Les deux équipes sont revenues et veulent jouer : il relance le match (environ 12 minutes d'interruption selon lui).",
-          "source": "sna",
+          "court": "Le jeu reprend",
+          "detail": "Après le retour des joueurs, la sécurité lui demande encore d'arrêter un moment à cause des supporters. « Après environ 12 minutes, le jeu a repris. »",
           "doc": "tas_sentence",
-          "page": null
+          "page": 3,
+          "para": "8",
+          "source": "sna"
         },
         {
           "acteur": "commissaire",
           "camp": "NEUTRE",
           "court": "Reprise après ~14 min",
-          "detail": "Constate l'interruption puis la reprise du match, qu'il estime à environ quatorze minutes.",
-          "source": "yab",
+          "detail": "« Le match s'est arrêté environ 14 minutes puis a continué. »",
           "doc": "tas_sentence",
-          "page": null
+          "page": 4,
+          "para": "9",
+          "source": "yab"
         },
         {
           "acteur": "disciplinaire",
           "camp": "SEN",
-          "court": "Reprise = pas d'abandon",
-          "detail": "La reprise autorisée par l'arbitre montre que le match n'a pas été abandonné.",
-          "source": "fafr",
-          "doc": "caf_disc",
-          "page": null
+          "court": "L'arbitre a tranché",
+          "detail": "L'arbitre, seul maître du match, a consciemment autorisé la reprise : il a « ratifié » le retour. Le Maroc n'a d'ailleurs pas joué sous réserve.",
+          "doc": "tas_sentence",
+          "page": 6,
+          "para": "16",
+          "source": "fafr"
         },
         {
           "acteur": "appel",
           "camp": "MAR",
-          "court": "N'efface pas la faute",
-          "detail": "Le premier jury a donné une « importance excessive » à la reprise. Revenir sur le terrain n'efface pas l'infraction, et le jury peut sanctionner après le match.",
-          "source": "pulse",
-          "doc": "caf_appel",
-          "page": null
+          "court": "Poids excessif à la reprise",
+          "detail": "Le premier jury a donné une importance excessive à l'autorisation de reprise. L'arbitre ne pouvait pas « purger » une infraction déjà commise.",
+          "doc": "tas_sentence",
+          "page": 8,
+          "para": "22",
+          "source": "pulse"
         },
         {
           "acteur": "tas",
           "camp": "SEN",
           "court": "Décision du seul arbitre",
-          "detail": "Reprendre ou arrêter relevait de sa seule appréciation (doctrine du « terrain de jeu »). Aucune erreur de droit, aucun arbitraire, malgré un « climat d'extrême tension ».",
-          "source": "sna",
+          "detail": "Reprendre ou arrêter relevait de lui seul (doctrine du « terrain de jeu »). Pas d'erreur de droit, pas d'arbitraire malgré un « climat d'extrême tension ». Il note que la reprise servait aussi le Maroc, qui pouvait tirer son penalty.",
           "doc": "tas_sentence",
-          "page": null
+          "page": 41,
+          "para": "138-140",
+          "source": "sna"
         }
       ]
     },
     {
       "minute": "90+23",
       "titre": "Penalty arrêté",
-      "fait": "Brahim Díaz tente une Panenka, Édouard Mendy l'arrête. Fait de jeu, sans débat.",
+      "fait": "Brahim Díaz tire le penalty, le gardien sénégalais l'arrête. Fait de jeu, sans débat.",
       "lectures": []
     },
     {
       "minute": "Prol.",
-      "titre": "But de Pape Gueye · 1-0",
-      "fait": "En prolongation, Pape Gueye marque. Le Sénégal gagne 1-0 sur le terrain.",
+      "titre": "But du Sénégal · 1-0",
+      "fait": "En prolongation, le Sénégal marque. Le trophée lui est remis à la fin du match.",
       "lectures": []
     }
   ],
@@ -309,9 +326,10 @@
       "date": "28 janvier",
       "camp": "SEN",
       "score": "1-0 Sénégal",
-      "detail": "Résultat du terrain confirmé, réclamation marocaine rejetée.",
-      "doc": "caf_disc",
-      "page": null
+      "detail": "Réclamation marocaine rejetée, résultat du terrain maintenu.",
+      "doc": "tas_sentence",
+      "page": 5,
+      "para": "15"
     },
     {
       "acteur": "appel",
@@ -319,17 +337,19 @@
       "camp": "MAR",
       "score": "3-0 Maroc",
       "detail": "Sénégal déclaré forfait, victoire marocaine sur tapis vert.",
-      "doc": "caf_appel",
-      "page": null
+      "doc": "tas_sentence",
+      "page": 7,
+      "para": "21"
     },
     {
       "acteur": "tas",
       "date": "24 novembre",
       "camp": "SEN",
       "score": "1-0 Sénégal",
-      "detail": "Décision d'appel annulée à l'unanimité, titre rendu au Sénégal.",
+      "detail": "Décision d'appel annulée, décision du Jury disciplinaire confirmée.",
       "doc": "tas_sentence",
-      "page": null
+      "page": 53,
+      "para": "Dispositif"
     }
   ],
   "documents": {
