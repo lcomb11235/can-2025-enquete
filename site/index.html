@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sénégal – Maroc : la finale sous enquête</title>
+<style>
+  :root{
+    --bg:#0b0b0c; --block:#232325; --line:#2e2e31; --txt:#f2f2f2; --mut:#9a9aa0;
+    --sen:#2f7d4f; --sen-t:rgba(47,125,79,.16); --mar:#b03a3a; --mar-t:rgba(176,58,58,.16);
+    --neu-t:rgba(255,255,255,.05);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:620px;margin:0 auto;padding:18px 14px 60px}
+  h1{font-size:30px;margin:4px 0 2px;letter-spacing:-.5px}
+  .sub{color:var(--mut);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+  .intro{color:var(--mut);font-size:14px;line-height:1.45;margin:12px 0 4px}
+
+  /* barre des camps, collante */
+  .lanes{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;margin:0 -2px}
+  .lanes-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .lane{border-radius:10px;padding:10px;text-align:center;font-weight:700;letter-spacing:1px;font-size:15px}
+  .lane.sen{background:var(--sen)} .lane.mar{background:var(--mar)}
+  .lane small{display:block;font-weight:500;font-size:10px;letter-spacing:.5px;opacity:.85;margin-top:2px;text-transform:uppercase}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:#141416;color:var(--txt);border-radius:999px;
+    padding:6px 11px;font-size:13px;cursor:pointer;white-space:nowrap}
+  .chip.on{background:#fff;color:#000;border-color:#fff}
+  .chip .f{margin-right:5px}
+  .info{display:none;margin-top:8px;background:#141416;border:1.5px solid var(--c,#333);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.45;color:#d6d6d6;max-height:42vh;overflow:auto}
+  .info.on{display:block}
+  .info .ih{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .info .ih b{font-size:16px;color:#fff}
+  .info .ih b .f{color:var(--c);margin-right:6px}
+  .info .x{background:none;border:0;color:var(--mut);font-size:20px;line-height:1;cursor:pointer;padding:0 2px}
+  .info .meta{color:var(--mut);font-size:12px;margin:3px 0 8px}
+  .info .note{margin-top:8px;color:#bfbfc5;font-style:italic}
+  .info .hint{margin-top:8px;font-size:11.5px;color:var(--mut)}
+
+  /* timeline */
+  .tl{position:relative;margin-top:8px}
+  .tl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);transform:translateX(-1px)}
+  .ev{position:relative;padding-top:22px}
+  .pill{position:relative;display:table;margin:0 auto 10px;background:var(--block);border-radius:999px;
+    padding:5px 13px;font-size:14px;font-variant-numeric:tabular-nums;color:#ddd}
+  .fact{position:relative;background:var(--block);border-radius:16px;padding:14px 16px;text-align:center}
+  .fact h2{margin:0;font-size:18px;text-transform:uppercase;letter-spacing:.4px}
+  .fact p{margin:6px 0 0;color:var(--mut);font-size:13.5px;line-height:1.4}
+  .fact.quiet h2{font-size:15px}
+
+  .cards{position:relative;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+  .neu{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .neu .card{width:66%}
+  .sides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .col{display:flex;flex-direction:column;gap:10px}
+
+  .card{position:relative;background:#000;border:1.5px solid var(--c);border-radius:14px;padding:10px 12px;
+    cursor:pointer;transition:opacity .2s, transform .2s;text-align:left}
+  .card.SEN{background:linear-gradient(var(--sen-t),var(--sen-t)),#000}
+  .card.MAR{background:linear-gradient(var(--mar-t),var(--mar-t)),#000}
+  .card.NEUTRE{background:linear-gradient(var(--neu-t),var(--neu-t)),#000}
+  .card .hd{display:flex;align-items:center;gap:7px;font-weight:700;font-size:15.5px}
+  .card .hd .f{color:var(--c);font-size:15px;width:16px;text-align:center}
+  .card .ct{margin-top:6px;font-size:13px;color:#d6d6d6}
+  .card .arrow{font-size:11px;letter-spacing:.5px;text-transform:uppercase;margin-top:6px;font-weight:600}
+  .card.SEN .arrow{color:#6fd39a} .card.MAR .arrow{color:#ff8a8a} .card.NEUTRE .arrow{color:var(--mut)}
+  .card .more{display:none;margin-top:8px;border-top:1px solid var(--line);padding-top:8px;font-size:13px;line-height:1.45;color:#cfcfd4}
+  .card .refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .card .refs a{font-size:11.5px;text-decoration:none;border-radius:999px;padding:4px 9px;white-space:nowrap}
+  .card .refs a.doc{background:#fff;color:#000;font-weight:600}
+  .card .refs a.press{border:1px solid var(--line);color:#9cc3ff}
+  .card .more .qui{color:var(--mut);font-size:11.5px;display:block;margin-bottom:4px}
+  .card.open .more{display:block}
+  .silence{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 10px;font-size:11.5px;color:#6d6d73;margin-top:10px;line-height:1.6;background:var(--bg);padding:2px 0}
+  .silence > span{white-space:nowrap}
+  .silence .lbl{flex-basis:100%;text-align:center}
+
+  .focus .card:not(.hl){opacity:.18}
+  .focus .silence span:not(.hl){opacity:.25}
+
+  .section{position:relative;text-align:center;margin:34px 0 0;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mut)}
+  .section b{background:var(--bg);padding:0 10px;position:relative}
+  .score{font-size:22px;font-weight:800;margin-top:6px;letter-spacing:-.3px}
+
+  .pos{position:relative;border-radius:14px;padding:12px;font-size:13px;line-height:1.45;color:#d6d6d6;height:100%}
+  .pos.SEN{background:linear-gradient(var(--sen-t),var(--sen-t)),#000;border:1.5px solid var(--sen)}
+  .pos.MAR{background:linear-gradient(var(--mar-t),var(--mar-t)),#000;border:1.5px solid var(--mar)}
+  .pos .ph{font-weight:800;font-size:17px;color:#fff}
+  .pos .pq{color:var(--mut);font-size:11.5px;margin-top:2px}
+  .pos p{margin:8px 0 0}
+  .pos .pp{color:#a9a9b0;font-size:12.5px}
+  .pos a{display:inline-block;margin-top:8px;font-size:11.5px;color:#9cc3ff;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 9px}
+  .pos-row{margin-top:14px}
+  footer{margin-top:40px;color:var(--mut);font-size:12px;line-height:1.5;border-top:1px solid var(--line);padding-top:14px}
+  footer a{color:#9cc3ff}
+  .err{color:#ff8a8a;padding:20px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 id="titre">Sénégal – Maroc</h1>
+  <div class="sub" id="sous"></div>
+  <p class="intro">Chaque carte, c'est la lecture d'un acteur sur un fait du match. <b>Sa position dit à qui elle profite</b> : à gauche le Sénégal, à droite le Maroc, au centre personne. Touchez une carte pour le détail, un acteur ci-dessous pour savoir qui il est.</p>
+
+  <div class="lanes">
+    <div class="lanes-row">
+      <div class="lane sen">🇸🇳 SÉNÉGAL<small>Favorable</small></div>
+      <div class="lane mar">MAROC 🇲🇦<small>Favorable</small></div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="info" id="info"></div>
+  </div>
+
+  <div class="tl" id="tl"></div>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ARROW = { SEN: "← Profite au Sénégal", MAR: "Profite au Maroc →", NEUTRE: "Neutre" };
+let focus = null;
+
+function card(D, l, extraHtml=""){
+  const a = D.acteurs[l.acteur], src = D.sources[l.source], doc = l.doc && D.documents[l.doc];
+  return `<div class="card ${l.camp}" data-a="${l.acteur}" style="--c:${a.couleur}">
+    <div class="hd"><span class="f">${a.forme}</span>${esc(a.nom)}</div>
+    ${extraHtml}
+    <div class="ct">${esc(l.court || "")}</div>
+    <div class="arrow">${ARROW[l.camp]}</div>
+    ${(l.detail || doc) ? `<div class="more"><span class="qui">${esc(a.qui)}</span>${esc(l.detail || "")}
+      <div class="refs">
+        ${doc ? `<a class="doc" href="${esc(doc.url)}${l.page ? "#page=" + l.page : ""}" target="_blank" rel="noopener">📄 ${esc(doc.court)}${l.page ? " · p. " + l.page : ""} ↗</a>` : ""}
+        ${src ? `<a class="press" href="${esc(src.url)}" target="_blank" rel="noopener">Presse : ${esc(src.titre.split(" – ")[0])} ↗</a>` : ""}
+      </div></div>` : ""}
+  </div>`;
+}
+
+function lanes(D, items, mk){
+  const neu = items.filter(x => x.camp === "NEUTRE");
+  const sen = items.filter(x => x.camp === "SEN");
+  const mar = items.filter(x => x.camp === "MAR");
+  let h = "";
+  if (neu.length) h += `<div class="neu">${neu.map(mk).join("")}</div>`;
+  if (sen.length || mar.length)
+    h += `<div class="sides"><div class="col">${sen.map(mk).join("")}</div><div class="col">${mar.map(mk).join("")}</div></div>`;
+  return h;
+}
+
+function render(D){
+  $("#titre").textContent = D.titre;
+  $("#sous").textContent = D.sousTitre;
+  const ids = Object.keys(D.acteurs);
+
+  $("#chips").innerHTML = ids.map(id => {
+    const a = D.acteurs[id];
+    return `<button class="chip" data-a="${id}"><span class="f" style="color:${a.couleur}">${a.forme}</span>${esc(a.nom)}</button>`;
+  }).join("");
+
+  let h = "";
+  D.evenements.forEach(ev => {
+    const quiet = !ev.lectures.length;
+    h += `<div class="ev"><div class="pill">${esc(ev.minute)}</div>
+      <div class="fact ${quiet ? "quiet" : ""}"><h2>${esc(ev.titre)}</h2><p>${esc(ev.fait)}</p></div>`;
+    if (!quiet){
+      h += `<div class="cards">${lanes(D, ev.lectures, l => card(D, l))}</div>`;
+      const said = new Set(ev.lectures.map(l => l.acteur));
+      const mute = ids.filter(id => !said.has(id));
+      if (mute.length) h += `<div class="silence"><span class="lbl">Ne se prononcent pas</span>${mute.map(id =>
+        `<span data-a="${id}"><span style="color:${D.acteurs[id].couleur}">${D.acteurs[id].forme}</span> ${esc(D.acteurs[id].nom)}</span>`).join("")}</div>`;
+    }
+    h += `</div>`;
+  });
+
+  h += `<div class="section"><b>Après le match · trois verdicts</b></div>`;
+  D.verdicts.forEach(v => {
+    h += `<div class="ev"><div class="pill">${esc(v.date)}</div>
+      <div class="cards">${lanes(D, [v], x => card(D, {...x, court: x.detail, detail: ""},`<div class="score">${esc(x.score)}</div>`))}</div></div>`;
+  });
+  if (D.positions && D.positions.length){
+    const pos = p => { const s = D.sources[p.source];
+      return `<div class="pos ${p.camp}"><div class="ph">${p.drapeau} ${esc(p.nom)}</div><div class="pq">${esc(p.qui)}</div>
+        <p>${esc(p.texte)}</p>${p.plus ? `<p class="pp">${esc(p.plus)}</p>` : ""}
+        ${s ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">Presse : ${esc(s.titre.split(" – ")[0])} ↗</a>` : ""}</div>`; };
+    h += `<div class="section"><b>Ce que défendent les deux camps</b></div>
+      <div class="ev"><div class="sides pos-row"><div class="col">${D.positions.filter(p=>p.camp==="SEN").map(pos).join("")}</div>
+      <div class="col">${D.positions.filter(p=>p.camp==="MAR").map(pos).join("")}</div></div></div>`;
+  }
+  $("#tl").innerHTML = h;
+
+  const used = [...new Set([...D.evenements.flatMap(e => e.lectures.map(l => l.source))])];
+  $("#foot").innerHTML = `<b>Méthode.</b> Les rapports de l'arbitre, du commissaire et du coordinateur sont connus par les citations qu'en font la décision d'appel de la CAF et la sentence du TAS, relayées par la presse. Minutes selon la sentence du TAS ; les rapports donnent des durées d'interruption différentes (10 à 14 min).<br><br>
+    <b>Sources</b><br>${used.map(k => `· <a href="${esc(D.sources[k].url)}" target="_blank" rel="noopener">${esc(D.sources[k].titre)}</a>`).join("<br>")}
+    <br><br>Mise à jour : ${esc(D.miseAJour)}`;
+
+  // interactions
+  $("#tl").addEventListener("click", e => {
+    const c = e.target.closest(".card"); if (!c || e.target.closest("a")) return;
+    c.classList.toggle("open");
+  });
+  $("#chips").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    setFocus(focus === b.dataset.a ? null : b.dataset.a);
+  });
+  $("#info").addEventListener("click", e => { if (e.target.closest(".x")) setFocus(null); });
+
+  function setFocus(id){
+    focus = id;
+    document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x.dataset.a === focus));
+    const tl = $("#tl");
+    tl.classList.toggle("focus", !!focus);
+    tl.querySelectorAll("[data-a]").forEach(x => x.classList.toggle("hl", x.dataset.a === focus));
+    const box = $("#info");
+    if (!id){ box.classList.remove("on"); return; }
+    const a = D.acteurs[id];
+    box.style.setProperty("--c", a.couleur);
+    box.innerHTML = `<div class="ih"><b><span class="f">${a.forme}</span>${esc(a.nom)}</b><button class="x" aria-label="Fermer">×</button></div>
+      <div class="meta">${esc(a.qui)}${a.nat ? " · " + esc(a.nat) : ""}</div>
+      <div>${esc(a.role || "")}</div>
+      ${a.note ? `<div class="note">${esc(a.note)}</div>` : ""}
+      <div class="hint">Ses cartes sont mises en évidence dans la timeline. Touchez à nouveau pour fermer.</div>`;
+    box.classList.add("on");
+  }
+}
+
+fetch("data.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(render)
+  .catch(err => { $("#tl").innerHTML = `<div class="err">Impossible de charger les données (${esc(err.message)}).</div>`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+{
+  "titre": "Sénégal – Maroc",
+  "sousTitre": "Finale de la CAN 2025 · Rabat, 18 janvier 2026",
+  "miseAJour": "27 novembre 2026",
+  "acteurs": {
+    "arbitre": {
+      "nom": "Arbitre",
+      "qui": "Jean-Jacques Ndala Ngambo",
+      "forme": "●",
+      "couleur": "#e8e8e8",
+      "nat": "RD Congo 🇨🇩",
+      "role": "Dirige le match. Seul juge sur le terrain : c'est lui qui décide d'interrompre, de reprendre ou d'arrêter définitivement la rencontre.",
+      "note": "Avait déjà arbitré le match d'ouverture Maroc–Comores."
+    },
+    "commissaire": {
+      "nom": "Commissaire",
+      "qui": "Ahmed Mahamed Megahed Osman",
+      "forme": "■",
+      "couleur": "#d9a24a",
+      "nat": "Égypte 🇪🇬",
+      "role": "Représentant de la CAF au stade. Il veille au bon déroulement de la rencontre et rédige un rapport officiel sur tout ce qui s'y passe, sur et autour du terrain.",
+      "note": ""
+    },
+    "coordinateur": {
+      "nom": "Coordinateur",
+      "qui": "Khaled Lemkecher",
+      "forme": "◆",
+      "couleur": "#5b8fd6",
+      "nat": "Tunisie 🇹🇳",
+      "role": "Coordinateur général de la finale. Il supervise l'organisation et la logistique du match, et rédige lui aussi un rapport.",
+      "note": "Son rapport a pesé lourd dans la décision du Jury d'appel."
+    },
+    "disciplinaire": {
+      "nom": "Jury disciplinaire",
+      "qui": "Présidé par Jane Njeri Onyango",
+      "forme": "▲",
+      "couleur": "#a98be0",
+      "nat": "Kenya 🇰🇪 (vice-présidente)",
+      "role": "Tribunal de première instance de la CAF. Il juge les incidents et les réclamations, et prononce les sanctions.",
+      "note": "Son président, sénégalais, n'a pas siégé dans cette affaire."
+    },
+    "appel": {
+      "nom": "Jury d'appel",
+      "qui": "Présidé par Roli Daibo Harriman",
+      "forme": "▼",
+      "couleur": "#4cc3c9",
+      "nat": "Nigeria 🇳🇬",
+      "role": "Tribunal d'appel de la CAF. Il réexamine les décisions du Jury disciplinaire quand une partie les conteste.",
+      "note": "Décision prise à 4 voix sur 5. La présence du président de la fédération tunisienne parmi ses membres a fait polémique."
+    },
+    "tas": {
+      "nom": "TAS",
+      "qui": "Gérald Simon (président), Ulrich Haas, Luigi Fumagalli",
+      "forme": "★",
+      "couleur": "#f0d264",
+      "nat": "France 🇫🇷 · Allemagne 🇩🇪 · Italie 🇮🇹",
+      "role": "Tribunal arbitral du sport, à Lausanne. Indépendant des fédérations, c'est le dernier recours en matière sportive. Sa sentence ne peut être attaquée que devant le Tribunal fédéral suisse, et seulement pour des vices de procédure.",
+      "note": "Décision rendue à l'unanimité des trois arbitres."
+    }
+  },
+  "sources": {
+    "sna": {
+      "titre": "Sport News Africa – Comment le Sénégal a récupéré son titre devant le TAS",
+      "url": "https://sportnewsafrica.com/actualites/can-2025-comment-le-senegal-a-recupere-son-titre-devant-le-tas/"
+    },
+    "yab": {
+      "titre": "Yabiladi – Les rapports des officiels cités par le TAS",
+      "url": "https://www.yabiladi.com/articles/details/208748/rapport-devoilent-causes-chaos-finale.html"
+    },
+    "pulse": {
+      "titre": "Pulse Sénégal – Les motivations du Jury d'appel de la CAF",
+      "url": "https://www.pulse.sn/article/can-2025-attribuee-au-maroc-voici-toutes-les-motivations-du-jury-dappel-de-la-caf-2026040709413492568"
+    },
+    "fafr": {
+      "titre": "Footafrique – Ce que dit la sentence du TAS",
+      "url": "https://www.footafrique.com/can-2025-le-tas-ridiculise-la-caf-et-la-frmf/"
+    },
+    "g360": {
+      "titre": "Guinee360 – Pourquoi le TAS a donné raison au Sénégal",
+      "url": "https://www.guinee360.com/24/11/2026/can-2025-pourquoi-le-tas-a-t-il-donne-raison-au-senegal-decryptage-du-verdict/"
+    },
+    "sene": {
+      "titre": "SenePlus – Les zones d'ombre du verdict du Jury d'appel",
+      "url": "https://www.seneplus.com/article/les-zones-dombre-du-verdict-qui-prive-le-senegal-de-sa-can"
+    },
+    "aa": {
+      "titre": "AllAfrica – Les sanctions du Jury disciplinaire",
+      "url": "https://fr.allafrica.com/stories/202601290690.html"
+    },
+    "tribune": {
+      "titre": "La Nouvelle Tribune – Pourquoi le TAS a rétabli le Sénégal",
+      "url": "https://lanouvelletribune.info/2026/11/can-2025-pourquoi-le-tas-a-retabli-le-senegal-champion-dafrique/"
+    }
+  },
+  "evenements": [
+    {
+      "minute": "90+2",
+      "titre": "But refusé au Sénégal",
+      "fait": "Ismaïla Sarr pousse le ballon au fond, mais l'arbitre avait sifflé une faute juste avant. Pas de VAR.",
+      "lectures": [
+        {
+          "acteur": "arbitre",
+          "camp": "MAR",
+          "court": "Faute avant le but",
+          "detail": "Le coup de sifflet est antérieur au but : le but ne compte pas.",
+          "source": "sna",
+          "doc": null,
+          "page": null
+        }
+      ]
+    },
+    {
+      "minute": "90+7",
+      "titre": "Penalty accordé au Maroc",
+      "fait": "Sur un corner, Malick Diouf retient Brahim Díaz dans la surface. L'arbitre consulte la VAR et accorde le penalty.",
+      "lectures": [
+        {
+          "acteur": "arbitre",
+          "camp": "MAR",
+          "court": "Faute de Diouf",
+          "detail": "Penalty accordé après revisionnage VAR. Il signale que joueurs et staffs des deux camps se sont massés autour de l'écran, l'empêchant de travailler.",
+          "source": "yab",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "commissaire",
+          "camp": "NEUTRE",
+          "court": "Tensions des deux côtés",
+          "detail": "À 90+6, des officiels et remplaçants des deux équipes ont tenté d'en venir aux mains. Aucun avis sur le penalty lui-même.",
+          "source": "yab",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "disciplinaire",
+          "camp": "NEUTRE",
+          "court": "Sanctionne les deux camps",
+          "detail": "Ismaïla Sarr et Iliman Ndiaye suspendus pour comportement antisportif envers l'arbitre ; la fédération marocaine sanctionnée pour l'intrusion dans la zone VAR.",
+          "source": "aa",
+          "doc": "caf_disc",
+          "page": null
+        }
+      ]
+    },
+    {
+      "minute": "90+8",
+      "titre": "Départ des joueurs sénégalais",
+      "fait": "Sur consigne de Pape Thiaw, la plupart des joueurs sénégalais rentrent aux vestiaires. Sadio Mané reste sur la pelouse.",
+      "lectures": [
+        {
+          "acteur": "arbitre",
+          "camp": "NEUTRE",
+          "court": "Interruption temporaire",
+          "detail": "Son rapport parle d'une « interruption temporaire » : les joueurs sont aux vestiaires sur ordre du coach, le jeu reste suspendu.",
+          "source": "g360",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "commissaire",
+          "camp": "MAR",
+          "court": "Sortie ordonnée par le coach",
+          "detail": "Confirme que l'entraîneur a demandé aux joueurs de quitter le terrain et que la plupart sont partis. Son rapport sera retenu par le Jury d'appel.",
+          "source": "pulse",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "coordinateur",
+          "camp": "MAR",
+          "court": "Absents ~10 minutes",
+          "detail": "Joueurs et staff absents environ dix minutes. Il note aussi qu'un joueur est resté et a demandé qu'on ramène ses coéquipiers. Le Jury d'appel s'appuie sur ce rapport pour parler d'« abandon de terrain ».",
+          "source": "sene",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "disciplinaire",
+          "camp": "SEN",
+          "court": "Pas un abandon",
+          "detail": "Les articles 82 et 84 visent un abandon définitif, pas une sortie temporaire suivie d'une reprise. La réclamation marocaine est rejetée (mais Pape Thiaw est suspendu 5 matchs).",
+          "source": "fafr",
+          "doc": "caf_disc",
+          "page": null
+        },
+        {
+          "acteur": "appel",
+          "camp": "MAR",
+          "court": "Infraction dès la sortie",
+          "detail": "Quitter le terrain sans autorisation suffit : l'infraction est consommée au moment de la sortie, définitive ou non. Décision prise à 4 voix sur 5.",
+          "source": "pulse",
+          "doc": "caf_appel",
+          "page": null
+        },
+        {
+          "acteur": "tas",
+          "camp": "SEN",
+          "court": "Retrait temporaire",
+          "detail": "L'article 82 vise des retraits définitifs. Le comportement est contraire aux valeurs du football, mais il relève des sanctions disciplinaires, pas du résultat.",
+          "source": "g360",
+          "doc": "tas_sentence",
+          "page": null
+        }
+      ]
+    },
+    {
+      "minute": "90+15",
+      "titre": "Incidents en tribunes",
+      "fait": "Des supporters tentent d'envahir la pelouse ; un laser vise le gardien sénégalais.",
+      "lectures": [
+        {
+          "acteur": "commissaire",
+          "camp": "NEUTRE",
+          "court": "Fautes des deux publics",
+          "detail": "Supporters sénégalais : agressions d'agents de sécurité, projectiles, tentative d'envahissement. Supporters marocains : laser sur le gardien sénégalais, « quelques secondes seulement ».",
+          "source": "yab",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "coordinateur",
+          "camp": "NEUTRE",
+          "court": "Violences prolongées",
+          "detail": "Des supporters escaladent les panneaux publicitaires et blessent plusieurs agents ; les violences durent jusqu'à l'intervention des forces anti-émeute.",
+          "source": "yab",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "disciplinaire",
+          "camp": "NEUTRE",
+          "court": "Amendes aux deux",
+          "detail": "Amendes pour les deux fédérations : plus de 600 000 $ côté sénégalais, 315 000 $ côté marocain.",
+          "source": "aa",
+          "doc": "caf_disc",
+          "page": null
+        }
+      ]
+    },
+    {
+      "minute": "90+19",
+      "titre": "Reprise du jeu",
+      "fait": "Mané ramène ses coéquipiers. L'arbitre siffle la reprise après 10 à 14 minutes d'interruption selon les rapports.",
+      "lectures": [
+        {
+          "acteur": "arbitre",
+          "camp": "NEUTRE",
+          "court": "Conditions réunies",
+          "detail": "Les deux équipes sont revenues et veulent jouer : il relance le match (environ 12 minutes d'interruption selon lui).",
+          "source": "sna",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "commissaire",
+          "camp": "NEUTRE",
+          "court": "Reprise après ~14 min",
+          "detail": "Constate l'interruption puis la reprise du match, qu'il estime à environ quatorze minutes.",
+          "source": "yab",
+          "doc": "tas_sentence",
+          "page": null
+        },
+        {
+          "acteur": "disciplinaire",
+          "camp": "SEN",
+          "court": "Reprise = pas d'abandon",
+          "detail": "La reprise autorisée par l'arbitre montre que le match n'a pas été abandonné.",
+          "source": "fafr",
+          "doc": "caf_disc",
+          "page": null
+        },
+        {
+          "acteur": "appel",
+          "camp": "MAR",
+          "court": "N'efface pas la faute",
+          "detail": "Le premier jury a donné une « importance excessive » à la reprise. Revenir sur le terrain n'efface pas l'infraction, et le jury peut sanctionner après le match.",
+          "source": "pulse",
+          "doc": "caf_appel",
+          "page": null
+        },
+        {
+          "acteur": "tas",
+          "camp": "SEN",
+          "court": "Décision du seul arbitre",
+          "detail": "Reprendre ou arrêter relevait de sa seule appréciation (doctrine du « terrain de jeu »). Aucune erreur de droit, aucun arbitraire, malgré un « climat d'extrême tension ».",
+          "source": "sna",
+          "doc": "tas_sentence",
+          "page": null
+        }
+      ]
+    },
+    {
+      "minute": "90+23",
+      "titre": "Penalty arrêté",
+      "fait": "Brahim Díaz tente une Panenka, Édouard Mendy l'arrête. Fait de jeu, sans débat.",
+      "lectures": []
+    },
+    {
+      "minute": "Prol.",
+      "titre": "But de Pape Gueye · 1-0",
+      "fait": "En prolongation, Pape Gueye marque. Le Sénégal gagne 1-0 sur le terrain.",
+      "lectures": []
+    }
+  ],
+  "verdicts": [
+    {
+      "acteur": "disciplinaire",
+      "date": "28 janvier",
+      "camp": "SEN",
+      "score": "1-0 Sénégal",
+      "detail": "Résultat du terrain confirmé, réclamation marocaine rejetée.",
+      "doc": "caf_disc",
+      "page": null
+    },
+    {
+      "acteur": "appel",
+      "date": "17 mars",
+      "camp": "MAR",
+      "score": "3-0 Maroc",
+      "detail": "Sénégal déclaré forfait, victoire marocaine sur tapis vert.",
+      "doc": "caf_appel",
+      "page": null
+    },
+    {
+      "acteur": "tas",
+      "date": "24 novembre",
+      "camp": "SEN",
+      "score": "1-0 Sénégal",
+      "detail": "Décision d'appel annulée à l'unanimité, titre rendu au Sénégal.",
+      "doc": "tas_sentence",
+      "page": null
+    }
+  ],
+  "documents": {
+    "tas_sentence": {
+      "titre": "Sentence du TAS (TAS 2026/A/12295)",
+      "court": "Sentence TAS",
+      "url": "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/12295%20sentence%20finale.pdf"
+    },
+    "tas_cp": {
+      "titre": "Communiqué du TAS, 24 novembre 2026",
+      "court": "Communiqué TAS",
+      "url": "https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/Communication%20du%20TAS%20aux%20m%C3%A9dias_12295_d%C3%A9cision.pdf"
+    },
+    "caf_disc": {
+      "titre": "Communiqué CAF – Jury disciplinaire, 28 janvier 2026",
+      "court": "Communiqué CAF",
+      "url": "https://www.cafonline.com/fr/infos/finale-de-la-totalenergies-caf-coupe-d-afrique-des-nations-maroc-2025-le-jury-disciplinaire-de-la-caf-prononce-des-sanctionsmarocaine-de-football-frmf/"
+    },
+    "caf_appel": {
+      "titre": "Communiqué CAF – Jury d'appel, 17 mars 2026",
+      "court": "Communiqué CAF",
+      "url": "https://www.cafonline.com/fr/infos/declaration-aux-medias-du-jury-d-appel-de-la-caf/"
+    }
+  },
+  "positions": [
+    {
+      "camp": "SEN",
+      "nom": "FSF",
+      "qui": "Fédération sénégalaise de football",
+      "drapeau": "🇸🇳",
+      "texte": "La reprise du jeu est une décision de terrain que l'arbitre a prise et qu'aucun juge ne peut refaire. Le match est allé à son terme : son résultat, 1-0, doit compter.",
+      "plus": "Elle reprochait aussi au Jury d'appel une décision rendue d'abord sans motifs.",
+      "source": "sna"
+    },
+    {
+      "camp": "MAR",
+      "nom": "FRMF",
+      "qui": "Fédération royale marocaine de football",
+      "drapeau": "🇲🇦",
+      "texte": "Les Sénégalais ont quitté le terrain sans autorisation : l'article 82 s'applique, avec une défaite 3-0. L'arbitre aurait dû arrêter le match, et la doctrine du « terrain de jeu » ne couvre pas ces conséquences.",
+      "plus": "Après la sentence, elle a protesté et peut encore saisir le Tribunal fédéral suisse dans les 30 jours, sur la procédure uniquement.",
+      "source": "sna"
+    }
+  ]
+}
